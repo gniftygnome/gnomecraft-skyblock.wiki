@@ -22,7 +22,7 @@
 | [cat_jam](https://modrinth.com/mod/cat_jam)  | client  | as ordained by Sulpher  |
 | [charcoal-plus](https://modrinth.com/mod/charcoalplus)  | both  | furnace fuel efficiency  |
 | [chat_heads](https://github.com/dzwdz/chat_heads)  | client  | optional chat improvement  |
-| [cinderscapes](https://github.com/TerraformersMC/Cinderscapes)  | both  | add Nether biomes  |
+| [cinderscapes](https://github.com/TerraformersMC/Cinderscapes)  | both  | add Nether biomes and resources  |
 | [ClearDespawn](https://modrinth.com/mod/cleardespawn)  | client  | visual indicator of impending item despawn  |
 | [cloth-config](https://modrinth.com/mod/cloth-config)  | both  | required library  |
 | [Clumps](https://github.com/jaredlll08/Clumps)  | server  | experience orbs performance improvement  |
@@ -88,27 +88,27 @@
 | [raknetify](https://modrinth.com/plugin/raknetify)  | both  | improves connectivity over poor quality network links  |
 | [reacharound](https://github.com/spAnser/reacharound)  | client  | bedrock reach-around placement for java edition  |
 | [rocks](https://modrinth.com/mod/this-rocks)  | both  | provides stone fragments used extensively in early game  |
-| servertick-mc1.20-1.8.jar  |  |  |
-| shulkerboxtooltip-fabric-4.0.4+1.20.1.jar  |  |  |
-| simpletech-2.3.0+gnifty1.jar  |  |  |
-| skylark-1.0.0-beta.1.jar  |  |  |
-| skys-the-limit-0.2.0.jar  |  |  |
-| sodium-fabric-mc1.20.1-0.5.3.jar  |  |  |
-| soundphysics-fabric-1.20.1-1.2.1.jar  |  |  |
-| spark-1.10.53-fabric.jar  |  |  |
-| spatialharvesters_Fabric_1.20.x-0.11.13c+gnifty1.jar  |  |  |
-| starlight-1.1.2+fabric.dbc156f.jar  |  |  |
-| stendhal-1.3.9-1.20.jar  |  |  |
-| syncmatica-1.20.1-0.3.10.jar  |  |  |
-| TaxFreeLevels-1.3.6-fabric-1.20.2.jar  |  |  |
-| terrestria-6.0.10.jar  |  |  |
-| tooltipfix-1.1.1-1.20.jar  |  |  |
-| traverse-7.0.9.jar  |  |  |
-| trinkets-3.7.1.jar  |  |  |
-| villager-hats-1.6.1+1.20.jar  |  |  |
-| windchimes-1.2.4+1.20.jar  |  |  |
-| wmitaf-fabric-mc1.19.3-3.2.0.jar  |  |  |
-| woodenhoppers-1.6.0.jar  |  |  |
-| wthit-fabric-8.4.0.jar  |  |  |
-| Xaeros_Minimap_23.8.3_Fabric_1.20.jar  |  |  |
-| XaerosWorldMap_1.35.0_Fabric_1.20.jar  |  |  |
+| [servertick](https://github.com/sammko/servertick-fabric)  | both  | optional performance debugging  |
+| [shulkerboxtooltip](https://modrinth.com/mod/shulkerboxtooltip)  | both  | player convenience  |
+| [simpletech](https://modrinth.com/mod/simpletech)  | both  | early game resource acquisition  |
+| [skylark](https://github.com/gniftygnome/skylark/wiki)  | both  | worldgen and player spawn  |
+| [skys-the-limit](https://github.com/gniftygnome/skys-the-limit)  | both  | skyblock glue mod  |
+| [sodium](https://modrinth.com/mod/sodium)  | client  | visual improvement  |
+| [soundphysics](https://github.com/henkelmax/sound-physics-remastered)  | client  | audible improvement  |
+| [spark](https://spark.lucko.me/docs)  | both  | optional performance debugging  |
+| [spatialharvesters](https://modrinth.com/mod/spatial-harvesters-fabric)  | both  | mid to late game resource acquisition  |
+| [starlight](https://github.com/PaperMC/Starlight)  | server  | light engine performance  |
+| [stendhal](https://modrinth.com/mod/stendhal)  | client  | optional books and text improvements; WARNING: NOT OPEN SOURCE  |
+| [syncmatica](https://github.com/End-Tech/syncmatica)  | both  | optional, enables sharing litematica schematics  |
+| [TaxFreeLevels](https://github.com/Fourmisain/TaxFreeLevels)  | both  | gameplay improvement  |
+| [terrestria](https://github.com/TerraformersMC/Terrestria)  | both  | add Overworld biomes and resources  |
+| [tooltipfix](https://github.com/kyrptonaught/tooltipfix)  | client  | make tooltips wrap  |
+| [traverse](https://github.com/TerraformersMC/Traverse)  | both  | add Overworld biomes and resources  |
+| [trinkets](https://github.com/emilyploszaj/trinkets)  | both  | required library  |
+| [villager-hats](https://github.com/PinkGoosik/villager-hats)  | both  | acquire and wear villager hats  |
+| [windchimes](https://github.com/Hibiii/Windchimes)  | both  | adds wind chimes; a true audible improvement  |
+| [wmitaf](https://github.com/ShaksterNano/WMITAF)  | client  | better tooltips  |
+| [woodenhoppers](https://github.com/haykam821/Wooden-Hoppers)  | both  | early game item movement and automation  |
+| [wthit](https://github.com/badasintended/wthit)  | both  | better tooltips  |
+| [Xaeros_Minimap](https://modrinth.com/mod/xaeros-minimap)  | client  | add mini-map; WARNING: NOT OPEN SOURCE  |
+| [XaerosWorldMap](https://modrinth.com/mod/xaeros-world-map)  | both  | add in-game map; WARNING: NOT OPEN SOURCE  |
