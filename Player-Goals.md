@@ -4,10 +4,14 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 
 ## Things to Acquire
 
+* [Bone](./Player-Goals:-Bone)
+* [Coal](./Player-Goals:-Coal)
 * [Dirt](./Player-Goals:-Dirt)
+* [Iron Nugget](./Player-Goals:-Iron-Nugget)
 * [Sieve](./Player-Goals:-Sieve)
 * [String](./Player-Goals:-String)
 * [Tree Bark](./Player-Goals:-Tree-Bark)
+
 
 
 ## Gameplay Goals
