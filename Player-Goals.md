@@ -1,0 +1,9 @@
+# Player Goals
+
+This is the primary player documentation for the Gnomecraft skyblock modpack.  You can search this page for specific things you want to do or acquire, and if they are available via a different path than in vanilla, we will try to have it documented here.
+
+## Things to Acquire
+
+* [[Player Goals: Dirt]]
+
+## Gameplay Goals
