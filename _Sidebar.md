@@ -18,7 +18,7 @@
 
 
   </ul>
-  &nbsp;&nbsp;<br /><b>Gameplay Goals</b>
+  &nbsp;&nbsp;<b>Gameplay Goals</b>
   <ul>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Flowstone">Player Goals: Flowstone</a></li>
 
