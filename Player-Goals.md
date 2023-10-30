@@ -6,5 +6,6 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 
 * [[Player Goals: Dirt]]
 * [[Player Goals: String]]
+* [[Player Goals: Tree Bark]]
 
 ## Gameplay Goals
