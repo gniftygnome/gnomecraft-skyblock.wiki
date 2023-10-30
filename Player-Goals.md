@@ -4,9 +4,10 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 
 ## Things to Acquire
 
-* [[Player Goals: Dirt]]
-* [[Player Goals: Sieve]]
-* [[Player Goals: String]]
-* [[Player Goals: Tree Bark]]
+* [Dirt](./Player-Goals:-Dirt)
+* [Sieve](./Player-Goals:-Sieve)
+* [String](./Player-Goals:-String)
+* [Tree Bark](./Player-Goals:-Tree-Bark)
+
 
 ## Gameplay Goals
