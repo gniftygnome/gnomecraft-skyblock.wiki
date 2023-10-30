@@ -4,6 +4,6 @@ The Gnomecraft Skyblock modpack is loosely inspired by various skyblock implemen
 
 * This is a Fabric modpack.  It may work in Quilt, but it is not tested or specifically designed to do so.  It is not for Forge.
 
-* [Information about Mods](InformationAboutMods): A list of the mods in the current edition of the modpack, with links to their wiki or description, and info about their purpose in hte modpack.
+* [[Information about Mods]]: A list of the mods in the current edition of the modpack, with links to their wiki or description, and info about their purpose in hte modpack.
 
 * [Player Goals](PlayerGoals): Things the player might want to do or acquire, and how to go about it.  This is primarily focused on things acquired in a non-vanilla manner.
