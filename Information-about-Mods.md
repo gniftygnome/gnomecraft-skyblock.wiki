@@ -59,35 +59,35 @@
 | [inventory-control-tweaks](https://modrinth.com/mod/inventory-control-tweaks)  | client  | various inventory control improvements  |
 | [invisibleframes](https://modrinth.com/mod/invisible-frames-mod)  | server  | builder convenience  |
 | [iris](https://modrinth.com/mod/iris)  | client  | allows the use of shaders  |
-| jei-1.20.1-fabric-15.2.0.27.jar  |  |  |
-| jline4mcdsrv-0.4.3.jar  |  |  |
-| justenoughkeys-0.5.3+gnifty3-fabric.jar  |  |  |
-| justmobheads-1.20.1-7.3.jar  |  |  |
-| justplayerheads-1.20.1-3.1.jar  |  |  |
-| KeepHeadNames-1.5.1-fabric-1.19.3.jar  |  |  |
-| lambdynamiclights-2.3.2+1.20.1.jar  |  |  |
-| leaf-decay-1.5.0+gnifty1-1.20.1.jar  |  |  |
-| light-overlay-8.0.0.jar  |  |  |
-| litematica-fabric-1.20.1-0.15.3.jar  |  |  |
-| lithium-fabric-mc1.20.1-0.11.2.jar  |  |  |
-| logical_zoom-0.0.20.jar  |  |  |
-| malilib-fabric-1.20.1-0.16.3.jar  |  |  |
-| mcf-easyfeed-1.4.0+gnifty1-1.20.jar  |  |  |
-| mcf-reap-1.7.1-1.20.1.jar  |  |  |
-| MobCatcher-Fabric-1.20-1.3.7+gnifty1.jar  |  |  |
-| modelfix-1.14-fabric.jar  |  |  |
-| modmenu-7.2.2.jar  |  |  |
-| nocreeperholes-1.2.1+gnifty2+1.19.4.jar  |  |  |
-| no-telemetry-1.7.0.jar  |  |  |
-| obtainable-end-1.0.1.jar  |  |  |
-| Pick-Block-Pro-1.7.20-mc1.20.1.jar  |  |  |
-| Pl3xMap-1.20.1-469.jar  |  |  |
-| polymorph-fabric-0.49.0+1.20.1.jar  |  |  |
-| Powah-5.0.2.jar  |  |  |
-| PresenceFootsteps-1.9.0.jar  |  |  |
-| raknetify-velocity-0.1.0+alpha.5.109-all.jar  |  |  |
-| reacharound+1.20-1.1.2.jar  |  |  |
-| rocks-1.7.1.jar  |  |  |
+| [jei](https://modrinth.com/mod/jei)  | client  | item, recipe, and ingredient convenience  |
+| [jline4mcdsrv](https://github.com/chirs241097/jline4mcdsrv)  | server  | improves server CLI  |
+| [justenoughkeys](https://github.com/starmun-0010/just-enough-keys)  | client  | configurably resolve key conflicts  |
+| [justmobheads](https://modrinth.com/mod/just-mob-heads)  | server  | collect any kind of mob head  |
+| [justplayerheads](https://modrinth.com/mod/just-player-heads)  | server  | collect player heads  |
+| [KeepHeadNames](https://github.com/Fourmisain/KeepHeadNames)  | server  | heads retain metadata when moved  |
+| [lambdynamiclights](https://github.com/LambdAurora/LambDynamicLights)  | client  | lights that move  |
+| [leaf-decay](https://github.com/omega-mc/leaf-decay)  | server  | fast accurate leaf decay  |
+| [light-overlay](https://modrinth.com/mod/light-overlay)  | client  | check light levels for planting or spawnproofing  |
+| [litematica](https://github.com/maruohon/litematica/wiki)  | client  | templating holograms for builder convenience  |
+| [lithium](https://modrinth.com/mod/lithium)  | both  | performance enhancer  |
+| [logical_zoom](https://github.com/LogicalGeekBoy/logical_zoom)  | client  | optional zoom (telescope) mod  |
+| [malilib](https://github.com/maruohon/malilib)  | client  | required lib for litematica  |
+| [mcf-easyfeed](https://modrinth.com/mod/mcf-easyfeed)  | server  | enables automation of feeding  |
+| [mcf-reap](https://modrinth.com/mod/maxvar-reap)  | server  | faster crop harvest-and-replant  |
+| [MobCatcher](https://github.com/muhammedesadcomert/Mob-Catcher-Fabric/)  | both  | catch and release mobs for easy transport  |
+| [modelfix](https://github.com/MehVahdJukaar/modelfix-multi)  | client  | visual improvement  |
+| [modmenu](https://modrinth.com/mod/modmenu)  | both  | because we have a lot of mods installed  |
+| [nocreeperholes](https://github.com/valoeghese/Nocreeperholes)  | server  | configurable suppression of mob griefing  |
+| [no-telemetry](https://github.com/kb-1000/no-telemetry)  | client  | do you like to be spied on  |
+| [obtainable-end](https://github.com/gniftygnome/obtainable-end/wiki)  | both  | provides a pathway to The End  |
+| [Pick-Block-Pro](https://github.com/Sjouwer/pick-block-pro)  | client  | improvements to block picking  |
+| [Pl3xMap](https://github.com/granny/Pl3xMap/wiki)  | server  | optional web map server  |
+| [polymorph](https://github.com/illusivesoulworks/polymorph)  | both  | access to conflicting recipes  |
+| [Powah](https://modrinth.com/mod/powah)  | both  | late game power for spatial harvesters  |
+| [PresenceFootsteps](https://modrinth.com/mod/presence-footsteps)  | client  | audible improvement  |
+| [raknetify](https://modrinth.com/plugin/raknetify)  | both  | improves connectivity over poor quality network links  |
+| [reacharound](https://github.com/spAnser/reacharound)  | client  | bedrock reach-around placement for java edition  |
+| [rocks](https://modrinth.com/mod/this-rocks)  | both  | provides stone fragments used extensively in early game  |
 | servertick-mc1.20-1.8.jar  |  |  |
 | shulkerboxtooltip-fabric-4.0.4+1.20.1.jar  |  |  |
 | simpletech-2.3.0+gnifty1.jar  |  |  |
