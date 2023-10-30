@@ -112,3 +112,9 @@
 | [wthit](https://github.com/badasintended/wthit)  | both  | better tooltips  |
 | [Xaeros_Minimap](https://modrinth.com/mod/xaeros-minimap)  | client  | add mini-map; WARNING: NOT OPEN SOURCE  |
 | [XaerosWorldMap](https://modrinth.com/mod/xaeros-world-map)  | both  | add in-game map; WARNING: NOT OPEN SOURCE  |
+
+## Notes
+
+* If you have any concerns about the closed-source mods (and you should!), none of them are strictly required.  In the Gnomecraft hosted skyblock game for which this modpack was created, Bone Equipment is required (because it is on the server).  However, without it you just have to wait longer to acquire armor (iron is very rare and precious, early game).  The other closed-source mods are merely client-side conveniences.
+
+* Not all of these mods are on Modrinth (for you neigh-sayers, they aren't all on CurseForge either).  Additionally, some of them are updated in PRs that have not yet been accepted, and therefore are not available anywhere as pre-built artifacts.  If we are ever able to get at least all the required mods into Modrinth, then we will make a Modrinth modpack.  Until then, you will have to acquire them via download from [the Gnomecraft site](https://www.gnomecraft.net/).
