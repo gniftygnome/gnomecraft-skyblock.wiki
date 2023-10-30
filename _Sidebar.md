@@ -3,7 +3,7 @@
 <ul>
 <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Information-about-Mods">Information about Mods</a></li>
 <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals">Player Goals</a>
-  <p><b>Things to Acquire</b></p>
+  <b>Things to Acquire</b>
   <ul>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Bone">Player Goals: Bone</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Coal">Player Goals: Coal</a></li>
