@@ -3,7 +3,7 @@
 <ul>
 <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Information-about-Mods">Information about Mods</a></li>
 <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals">Player Goals</a>
-  ## Things to Acquire
+  <h2>Things to Acquire</h2>
   <ul>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Bone">Player Goals: Bone</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Coal">Player Goals: Coal</a></li>
@@ -18,7 +18,7 @@
 
 
   </ul>
-  # Gameplay Goals
+  <h2>Gameplay Goals</h2>
   <ul>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Flowstone">Player Goals: Flowstone</a></li>
 
