@@ -1,4 +1,4 @@
-#1 ![Gnomecraft Skyblock](/gniftygnome/skys-the-limit/blob/master/src/main/resources/assets/skys-the-limit/icon.png)
+# Gnomecraft Skyblock
 
 <ul>
 <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki">Gnomecraft Skyblock</a></li>
