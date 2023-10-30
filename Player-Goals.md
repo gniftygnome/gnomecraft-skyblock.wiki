@@ -18,3 +18,4 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 
 
 ## Gameplay Goals
+* [Flowstone](./Player-Goals:-Flowstone)
