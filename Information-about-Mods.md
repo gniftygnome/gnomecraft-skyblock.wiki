@@ -34,31 +34,31 @@
 | [crossstitch](https://github.com/VelocityPowered/CrossStitch)  | server  | optional for server admins  |
 | [cullleaves](https://modrinth.com/mod/cull-leaves)  | client  | optional graphics performance; recommend [Better Leaves](https://modrinth.com/resourcepack/better-leaves) resource pack  |
 | [custom-item-range-combination](https://modrinth.com/mod/custom-item-range-combination)  | server  | item entity performance improvement  |
-| dark-loading-screen-1.6.14.jar  |  |  |
-| DisableCustomWorldsAdvice-4.1.jar  |  |  |
-| dispenser-cauldron-1.0.5.jar  |  |  |
-| DripSounds-1.19.4-0.3.2.jar  |  |  |
-| ductwork-0.7.4.jar  |  |  |
-| dynamic-fps-3.2.1+minecraft-1.20.0.jar  |  |  |
-| elytraslot-fabric-6.3.0+1.20.1.jar  |  |  |
-| entity_texture_features_fabric_1.20-4.5.1.jar  |  |  |
-| fabric-api-0.90.0+1.20.1.jar  |  |  |
-| FabricProxy-Lite-2.6.0.jar  |  |  |
-| fallingleaves-1.15.4+1.20.1.jar  |  |  |
-| farmers-delight-fabric-mc1.20.1-1.4.2.jar  |  |  |
-| ferritecore-6.0.0-fabric.jar  |  |  |
-| flowstone-5.0.0+1.20.1+gnifty1.jar  |  |  |
-| gottagofast-1.1.0.jar  |  |  |
-| grassseeds-1.20.1-3.0.jar  |  |  |
-| grind-enchantments-3.1.2+1.20.jar  |  |  |
-| icarus-1.16.jar  |  |  |
-| immersive_aircraft-0.6.2+1.20.1-fabric.jar  |  |  |
-| immersive-portals-3.3.4-mc1.20.1-fabric.jar  |  |  |
-| indium-1.0.27+mc1.20.1.jar  |  |  |
-| InGameAccountSwitcher-Fabric-1.20-8.0.2.jar  |  |  |
-| inventory-control-tweaks-1.3.27+MC1.20-1.20.1.jar  |  |  |
-| invisibleframes-1.1.0+1.20.jar  |  |  |
-| iris-mc1.20.1-1.6.10.jar  |  |  |
+| [dark-loading-screen](https://github.com/A5b84/dark-loading-screen)  | client  | optional client configurability  |
+| [DisableCustomWorldsAdvice](https://github.com/rdvdev2/DisableCustomWorldsAdvice)  | clent  | optional standard mod  |
+| [dispenser-cauldron](https://github.com/Frekvens1/Fabric-Dispenser-Cauldron)  | both  | automate lava generators  |
+| [DripSounds](https://modrinth.com/mod/dripsounds-fabric)  | client  | audible improvement  |
+| [ductwork](https://github.com/gniftygnome/ductwork/wiki)  | both  | vanilla+ style item movement  |
+| [dynamic-fps](https://github.com/juliand665/Dynamic-FPS)  | client  | useful for AFK activities  |
+| [elytraslot](https://github.com/illusivesoulworks/elytraslot)  | both  | armor simultaneously with elytra or wings  |
+| [entity_texture_features](https://github.com/Traben-0/Entity_Texture_Features)  | client  | optional enable custom entity textures  |
+| [fabric-api](https://fabricmc.net/wiki/start)  | both  | required library  |
+| [FabricProxy-Lite](https://github.com/OKTW-Network/FabricProxy-Lite)  | server  | optional for server admins  |
+| [fallingleaves](https://github.com/RandomMcSomethin/fallingleaves)  | client  | visual improvement  |
+| [farmers-delight](https://github.com/newhoryzon/farmers-delight-fabric)  | both  | ropes, bark, more crops  |
+| [ferritecore](https://github.com/malte0811/FerriteCore)  | both  | reduced memory consumption  |
+| [flowstone](https://modrinth.com/mod/flowstone)  | both  | access to Overworld ores via stone generation  |
+| [gottagofast](https://github.com/oskardotglobal/gottagofast-fabric)  | server  | improve flight performance  |
+| [grassseeds](https://modrinth.com/mod/grass-seeds)  | server  | one pathway to acquiring grass blocks  |
+| [grind-enchantments](https://modrinth.com/mod/grind-enchantments)  | both  | improve enchantment mechanics  |
+| [icarus](https://modrinth.com/mod/icarus) | both  | craft wings to fly  |
+| [immersive_aircraft](https://modrinth.com/mod/immersive-aircraft)  | both  | build aircraft to fly  |
+| [immersive-portals](https://github.com/iPortalTeam/ImmersivePortalsMod)  | both  | fancy portals  |
+| [indium](https://modrinth.com/mod/indium)  | client  | required library  |
+| [InGameAccountSwitcher](https://github.com/The-Fireplace-Minecraft-Mods/In-Game-Account-Switcher)  | client  | optional but useful  |
+| [inventory-control-tweaks](https://modrinth.com/mod/inventory-control-tweaks)  | client  | various inventory control improvements  |
+| [invisibleframes](https://modrinth.com/mod/invisible-frames-mod)  | server  | builder convenience  |
+| [iris](https://modrinth.com/mod/iris)  | client  | allows the use of shaders  |
 | jei-1.20.1-fabric-15.2.0.27.jar  |  |  |
 | jline4mcdsrv-0.4.3.jar  |  |  |
 | justenoughkeys-0.5.3+gnifty3-fabric.jar  |  |  |
