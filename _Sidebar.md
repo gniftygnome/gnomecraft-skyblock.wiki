@@ -15,8 +15,6 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Sieve">Player Goals: Sieve</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-String">Player Goals: String</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Tree-Bark">Player Goals: Tree Bark</a></li>
-
-
   </ul>
   &nbsp;&nbsp;<b>Gameplay Goals</b>
   <ul>
