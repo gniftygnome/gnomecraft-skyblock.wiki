@@ -6,6 +6,8 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 
 * [Bamboo](./Player-Goals:-Bamboo)
 * [Bone](./Player-Goals:-Bone)
+* [Bone Meal](./Player-Goals:-Bone-Meal)
+* [Cactus](./Player-Goals:-Cactus)
 * [Charcoal](./Player-Goals:-Charcoal)
 * [Charcoal Piece](./Player-Goals:-Charcoal-Piece)
 * [Coal](./Player-Goals:-Coal)
@@ -15,6 +17,8 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Iron Ingot](./Player-Goals:-Iron-Ingot)
 * [Iron Nugget](./Player-Goals:-Iron-Nugget)
 * [Kelp](./Player-Goals:-Kelp)
+* [Moss Block](./Player-Goals:-Moss-Block)
+* [Moss Carpet](./Player-Goals:-Moss-Carpet)
 * [Mushroom](./Player-Goals:-Mushroom)
 * [Raw Iron](./Player-Goals:-Raw-Iron)
 * [Sapling](./Player-Goals:-Sapling)
@@ -28,6 +32,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 
 
 ## Gameplay Goals
+* [Dyes](./Player-Goals:-Dyes)
 * [Fishing](./Player-Goals:-Fishing)
 * [Flowstone](./Player-Goals:-Flowstone)
 * [The End](./Player-Goals:-The-End)
