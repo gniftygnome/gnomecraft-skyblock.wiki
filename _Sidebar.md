@@ -14,6 +14,8 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Coal">Player Goals: Coal</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Crop">Player Goals: Crops and Seeds</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Dirt">Player Goals: Dirt</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Flowers">Player Goals: Flowers</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Grass-Block">Player Goals: Grass Block</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Iron-Bloom">Player Goals: Iron Bloom</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Iron-Ingot">Player Goals: Iron Ingot</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Iron-Nugget">Player Goals: Iron Nugget</a></li>
