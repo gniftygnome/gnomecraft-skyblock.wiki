@@ -5,6 +5,8 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 ## Things to Acquire
 
 * [Bamboo](./Player-Goals:-Bamboo)
+* [Black Gravel](./Player-Goals:-Black-Gravel)
+* [Black Sand](./Player-Goals:-Black-Sand)
 * [Bone](./Player-Goals:-Bone)
 * [Bone Meal](./Player-Goals:-Bone-Meal)
 * [Cactus](./Player-Goals:-Cactus)
@@ -16,6 +18,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Crops and Seeds](./Player-Goals:-Crop)
 * [Diamond](./Player-Goals:-Diamond)
 * [Dirt](./Player-Goals:-Dirt)
+* [Dripstone Block](./Player-Goals:-Dripstone-Block)
 * [Emerald](./Player-Goals:-Emerald)
 * [Flowers](./Player-Goals:-Flowers)
 * [Gold Ingot](./Player-Goals:-Gold-Ingot)
@@ -31,6 +34,10 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Moss Block](./Player-Goals:-Moss-Block)
 * [Moss Carpet](./Player-Goals:-Moss-Carpet)
 * [Mushroom](./Player-Goals:-Mushroom)
+* [Obsidian](./Player-Goals:-Obsidian)
+* [Obsidian Pile](./Player-Goals:-Obsidian-Pile)
+* [Obsidian Shard](./Player-Goals:-Obsidian-Shard)
+* [Pointed Dripstone](./Player-Goals:-Pointed-Dripstone)
 * [Raw Copper](./Player-Goals:-Raw-Copper)
 * [Raw Gold](./Player-Goals:-Raw-Gold)
 * [Raw Iron](./Player-Goals:-Raw-Iron)
