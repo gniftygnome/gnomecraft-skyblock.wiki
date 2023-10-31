@@ -13,6 +13,8 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Coal](./Player-Goals:-Coal)
 * [Crops and Seeds](./Player-Goals:-Crop)
 * [Dirt](./Player-Goals:-Dirt)
+* [Flowers](./Player-Goals:-Flowers)
+* [Grass Block](./Player-Goals:-Grass-Block)
 * [Iron Bloom](./Player-Goals:-Iron-Bloom)
 * [Iron Ingot](./Player-Goals:-Iron-Ingot)
 * [Iron Nugget](./Player-Goals:-Iron-Nugget)
@@ -29,7 +31,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Vine](./Player-Goals:-Vine)
 * [Volcanic Rock](./Player-Goals:-Volcanic-Rock)
 
-
+* [](./Player-Goals:-)
 
 ## Gameplay Goals
 * [Dyes](./Player-Goals:-Dyes)
