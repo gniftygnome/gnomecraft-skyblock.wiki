@@ -4,18 +4,33 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 
 ## Things to Acquire
 
+* [Bamboo](./Player-Goals:-Bamboo)
 * [Bone](./Player-Goals:-Bone)
+* [Charcoal](./Player-Goals:-Charcoal)
+* [Charcoal Piece](./Player-Goals:-Charcoal-Piece)
 * [Coal](./Player-Goals:-Coal)
+* [Crops and Seeds](./Player-Goals:-Crop)
 * [Dirt](./Player-Goals:-Dirt)
 * [Iron Bloom](./Player-Goals:-Iron-Bloom)
 * [Iron Ingot](./Player-Goals:-Iron-Ingot)
 * [Iron Nugget](./Player-Goals:-Iron-Nugget)
+* [Kelp](./Player-Goals:-Kelp)
+* [Mushroom](./Player-Goals:-Mushroom)
 * [Raw Iron](./Player-Goals:-Raw-Iron)
+* [Sapling](./Player-Goals:-Sapling)
 * [Sieve](./Player-Goals:-Sieve)
 * [String](./Player-Goals:-String)
+* [Sugar Cane](./Player-Goals:-Sugar-Cane)
 * [Tree Bark](./Player-Goals:-Tree-Bark)
+* [Vine](./Player-Goals:-Vine)
+* [Volcanic Rock](./Player-Goals:-Volcanic-Rock)
 
 
 
 ## Gameplay Goals
+* [Fishing](./Player-Goals:-Fishing)
 * [Flowstone](./Player-Goals:-Flowstone)
+* [The End](./Player-Goals:-The-End)
+* [The Nether](./Player-Goals:-The-Nether)
+* [Villagers](./Player-Goals:-Villagers)
+* [Volcanic Block Set](./Player-Goals:-Volcanic-Block-Set)
