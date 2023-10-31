@@ -15,3 +15,6 @@
   * Much like pointed dripstone with water above it, the fog catcher will eventually fill the cauldron with water.
   * (In hot climates, this mostly happens in the early morning, and in cold climates, this mostly happens in the evening.)
   * Use a bucket to collect the water from the cauldron.
+* Once the player has water, more can be farmed as in vanilla.
+  * Water buckets can be created by farming water using [Pointed Dripstone](./Player-Goals:-Pointed-Dripstone) and a cauldron, then collecting the lava in a bucket.
+  * An infinite water source can be created by placing two blocks of water so they create a third, and collecting the created water source with a bucket.
