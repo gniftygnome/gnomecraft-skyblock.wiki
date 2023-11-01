@@ -2,6 +2,20 @@
 
 This is the primary player documentation for the Gnomecraft skyblock modpack.  You can search this page for specific things you want to do or acquire, and if they are available via a different path than in vanilla, we will try to have it documented here.  For mod blocks and items, check the recipe via [JEI](https://modrinth.com/mod/jei).
 
+## Gameplay Goals
+
+* [Axes](./Player-Goals:-Axes)
+* [Dyes](./Player-Goals:-Dyes)
+* [Enchanting](./Player-Goals:-Enchanting)
+* [Farming](./Player-Goals:-Farming)
+* [Fishing](./Player-Goals:-Fishing)
+* [Flowstone](./Player-Goals:-Flowstone)
+* [Husbandry](./Player-Goals:-Husbandry)
+* [The End](./Player-Goals:-The-End)
+* [The Nether](./Player-Goals:-The-Nether)
+* [Villagers](./Player-Goals:-Villagers)
+* [Volcanic Block Set](./Player-Goals:-Volcanic-Block-Set)
+
 ## Things to Acquire
 
 * [Anvil](./Player-Goals:-Anvil)
@@ -64,16 +78,3 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Vine](./Player-Goals:-Vine)
 * [Volcanic Rock](./Player-Goals:-Volcanic-Rock)
 * [Water Bucket](./Player-Goals:-Water-Bucket)
-
-## Gameplay Goals
-* [Axes](./Player-Goals:-Axes)
-* [Dyes](./Player-Goals:-Dyes)
-* [Enchanting](./Player-Goals:-Enchanting)
-* [Farming](./Player-Goals:-Farming)
-* [Fishing](./Player-Goals:-Fishing)
-* [Flowstone](./Player-Goals:-Flowstone)
-* [Husbandry](./Player-Goals:-Husbandry)
-* [The End](./Player-Goals:-The-End)
-* [The Nether](./Player-Goals:-The-Nether)
-* [Villagers](./Player-Goals:-Villagers)
-* [Volcanic Block Set](./Player-Goals:-Volcanic-Block-Set)
