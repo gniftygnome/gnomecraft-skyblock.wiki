@@ -11,7 +11,9 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Black-Sand">Player Goals: Black Sand</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Bone">Player Goals: Bone</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Bone-Meal">Player Goals: Bone Meal</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Book">Player Goals: Book</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Cactus">Player Goals: Cactus</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Canvas">Player Goals: Canvas</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Charcoal">Player Goals: Charcoal</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Charcoal-Piece">Player Goals: Charcoal Piece</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Coal">Player Goals: Coal</a></li>
@@ -22,6 +24,7 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Dirt">Player Goals: Dirt</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Dripstone-Block">Player Goals: Dripstone Block</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Emerald">Player Goals: Emerald</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Enchanting-Table">Player Goals: Enchanting Table</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Flowers">Player Goals: Flowers</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Gold-Ingot">Player Goals: Gold Ingot</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Gold-Nugget">Player Goals: Gold Nugget</a></li>
@@ -35,6 +38,7 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Knife">Player Goals: Knife</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Lapis">Player Goals: Lapis Lazuli</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Lava-Bucket">Player Goals: Lava Bucket</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Leather">Player Goals: Leather</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Moss-Block">Player Goals: Moss Block</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Moss-Carpet">Player Goals: Moss Carpet</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Mushroom">Player Goals: Mushroom</a></li>
@@ -42,6 +46,7 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Obsidian-Pile">Player Goals: Obsidian Pile</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Obsidian-Shard">Player Goals: Obsidian Shard</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Organic-Compost">Player Goals: Organic Compost</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Paper">Player Goals: Paper</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Pointed-Dripstone">Player Goals: Pointed Dripstone</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Raw-Copper">Player Goals: Raw Copper</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Raw-Gold">Player Goals: Raw Gold</a></li>
@@ -65,8 +70,7 @@
   </ul>
   &nbsp;&nbsp;<b>Gameplay Goals</b>
   <ul>
-    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Flowstone">Player Goals: Flowstone</a></li>
-
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Axes">Player Goals: Axes</a></li>
   </ul>
 </li>
 </ul>
