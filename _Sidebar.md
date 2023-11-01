@@ -2,8 +2,12 @@
 
 <ul>
 <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Information-about-Mods">Information about Mods</a></li>
-<li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals">Player Goals</a>
-  <br />&nbsp;&nbsp;<b>Things to Acquire</b>
+<li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals">Player Goals</a></li>
+  &nbsp;&nbsp;<b>Gameplay Goals</b>
+  <ul>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Axes">Player Goals: Axes</a></li>
+  </ul>
+  &nbsp;&nbsp;<b>Things to Acquire</b>
   <ul>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Anvil">Player Goals: Anvil</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Bamboo">Player Goals: Bamboo</a></li>
@@ -67,10 +71,6 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Vine">Player Goals: Vine</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Volcanic-Rock">Player Goals: Volcanic Rock</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Water-Bucket">Player Goals: Water Bucket</a></li>
-  </ul>
-  &nbsp;&nbsp;<b>Gameplay Goals</b>
-  <ul>
-    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Axes">Player Goals: Axes</a></li>
   </ul>
 </li>
 </ul>
