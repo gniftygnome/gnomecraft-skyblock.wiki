@@ -5,6 +5,7 @@
 <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals">Player Goals</a>
   <br />&nbsp;&nbsp;<b>Things to Acquire</b>
   <ul>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Anvil">Player Goals: Anvil</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Bamboo">Player Goals: Bamboo</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Black-Gravel">Player Goals: Black Gravel</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Black-Sand">Player Goals: Black Sand</a></li>
