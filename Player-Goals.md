@@ -4,6 +4,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 
 ## Things to Acquire
 
+* [Anvil](./Player-Goals:-Anvil)
 * [Bamboo](./Player-Goals:-Bamboo)
 * [Black Gravel](./Player-Goals:-Black-Gravel)
 * [Black Sand](./Player-Goals:-Black-Sand)
