@@ -8,7 +8,7 @@ As soon as the player has acquired their first tuber or seeds, for the avoidance
 * Dry crops grow slowly.  Via the Crops love Rain mod, they will grow faster when it rains, particularly at night.
 * If any Farmer's Delight [Rich Soil](./Player-Goals:-Rich-Soil) is available, it will greatly speed up crop growth, and rich soil farmland does not revert to dirt when dry.
 * Crops can be harvested without breaking them thanks to the MaxVar Reap mod.  Simply right-click them with an empty hand.
-  :warning: However, when using a knife, do not harvest rice this way or you will not receive a panicle, only the straw.
+  :warning: However, when using a knife, do not harvest rice this way or you will not receive a panicle, only the straw. :warning:
 
 Available Crops:
 
