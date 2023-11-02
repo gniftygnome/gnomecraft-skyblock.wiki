@@ -3,6 +3,7 @@
 * Enchanting requires an [Enchanting Table](./Player-Goals:-Enchanting-Table) and some [Lapis Lazuli](./Player-Goals:-Lapis).
 * It is greatly improved by the addition of fifteen [Bookshelves](./Player-Goals:-Bookshelf), an [Anvil](./Player-Goals:-Anvil), and a [Grindstone](./Player-Goals:-Grindstone).
 
+
 Mods in the pack change several aspects of vanilla enchanting:
 * Axes are Weapons makes axes accept the Fortune enchantment, and enchanting tables can offer Sharpness, Smite and Bane of the Arthropods.
 * Fabric Anvils provides some higher-powered anvils with extended capabilities (and some cheaper ones with reduced capabilities).
