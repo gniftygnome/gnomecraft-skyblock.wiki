@@ -1,7 +1,7 @@
 # Enchanting
 
 * Enchanting requires an [Enchanting Table](./Player-Goals:-Enchanting-Table) and some [Lapis Lazuli](./Player-Goals:-Lapis).
-* It is greatly improved by the addition of fifteen [Bookshelves](./Player-Goals:-Bookshelf), an [Anvil](./Player-Goals:-Anvil), and a [Grindstone](./Player-Goals:-Grindstone).
+* It is greatly improved by the addition of fifteen [Bookshelves](./Player-Goals:-Bookshelf), an [Anvil](./Player-Goals:-Anvil), and a [Grindstone](./Player-Goals:-Grindstone).  
 
 
 Mods in the pack change several aspects of vanilla enchanting:
