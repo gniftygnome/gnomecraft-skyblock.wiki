@@ -30,6 +30,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Bone Meal](./Player-Goals:-Bone-Meal)
 * [Book](./Player-Goals:-Book)
 * [Bookshelf](./Player-Goals:-Bookshelf)
+* [Bow](./Player-Goals:-Bow)
 * [Cactus](./Player-Goals:-Cactus)
 * [Canvas](./Player-Goals:-Canvas)
 * [Charcoal](./Player-Goals:-Charcoal)
