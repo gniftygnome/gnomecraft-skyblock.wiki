@@ -28,3 +28,10 @@ Farming with [Villagers](./Player-Goals:-Villagers) works much like in vanilla M
 * Farmer's Delight crops can be farmed by villagers, except for rice.
 * Farmers do not fully understand pathfinding to crops on Farmer's Delight Rich Soil Farmland; place a few blocks of normal Farmland at the most remote points from the farmer's composter and the farmer will tend to the crops on rich farmland on their way.
 * Farmers have no issues with Terrestria's Andesol Farmland.
+
+## Tree Farming
+
+Tree farming is the same as it is in vanilla, except:
+
+* :warning: The Leaf Decay mod causes rapid leaf decay; watch where you are standing when breaking logs or other leaves! :warning:
+* Some Terrestria trees are large or complex or both.  As above, pay attention to where you are standing and what you are breaking.
