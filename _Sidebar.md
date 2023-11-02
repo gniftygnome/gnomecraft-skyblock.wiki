@@ -10,6 +10,7 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Enchanting">Player Goals: Enchanting</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Farming">Player Goals: Farming</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Fishing">Player Goals: Fishing</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Flight">Player Goals: Flight</a></li>
   </ul>
   &nbsp;&nbsp;<b>Things to Acquire</b>
   <ul>
