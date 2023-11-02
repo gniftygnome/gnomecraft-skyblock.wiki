@@ -6,6 +6,7 @@
   &nbsp;&nbsp;<b>Gameplay Goals</b>
   <ul>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Axes">Player Goals: Axes</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Dyes">Player Goals: Dyes</a></li>
   </ul>
   &nbsp;&nbsp;<b>Things to Acquire</b>
   <ul>
