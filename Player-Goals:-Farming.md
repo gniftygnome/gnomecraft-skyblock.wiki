@@ -10,7 +10,7 @@ As soon as the player has acquired their first tuber or seeds, for the avoidance
 * Crops can be harvested without breaking them thanks to the MaxVar Reap mod.  Simply right-click them with an empty hand.
   :warning: However, when using a knife, do not harvest rice this way or you will not receive a panicle, only the straw. :warning:
 
-Available Crops:
+## Available Crops:
 
 * Beetroot - Minecraft
 * Cabbage - Farmer's Delight
@@ -20,3 +20,11 @@ Available Crops:
 * Rice - Farmer's Delight - Must be planted in one-block deep water; harvest with a Farmer's Delight [Knife](./Player-Goals:-Knife) to acquire an additional drop of [Straw](./Player-Goals:-Straw)
 * Tomato - Farmer's Delight - Fruits repeatedly when mature; sometimes drops a rotton tomato, which can be crafted into tomato seeds or composted
 * Wheat - Minecraft - Harvest with a Farmer's Delight [Knife](./Player-Goals:-Knife) to acquire an additional drop of [Straw](./Player-Goals:-Straw)
+
+## Villager Farming
+
+Farming with [./Player-Goals:-Villagers]() works much like in vanilla Minecraft.  Notes:
+
+* Farmer's Delight crops can be farmed by villagers, except for rice.
+* Farmers do not fully understand pathfinding to crops on Farmer's Delight Rich Soil Farmland; place a few blocks of normal Farmland at the most remote points from the farmer's composter and the farmer will tend to the crops on rich farmland on their way.
+* Farmers have no issues with Terrestria's Andesol Farmland.
