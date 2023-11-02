@@ -17,6 +17,6 @@ Available Crops:
 * Carrot - Minecraft
 * Onion - Farmer's Delight
 * Potato - Minecraft
-* Rice - Farmer's Delight - Harvest with a Farmer's Delight [Knife](./Player-Goals:-Knife) to acquire an additional drop of [Straw](./Player-Goals:-Straw)
+* Rice - Farmer's Delight - Must be planted in one-block deep water; harvest with a Farmer's Delight [Knife](./Player-Goals:-Knife) to acquire an additional drop of [Straw](./Player-Goals:-Straw)
 * Tomato - Farmer's Delight - Sometimes drops a rotton tomato, which can be crafted into tomato seeds or composted
 * Wheat - Minecraft - Harvest with a Farmer's Delight [Knife](./Player-Goals:-Knife) to acquire an additional drop of [Straw](./Player-Goals:-Straw)
