@@ -23,7 +23,7 @@ As soon as the player has acquired their first tuber or seeds, for the avoidance
 
 ## Villager Farming
 
-Farming with [./Player-Goals:-Villagers]() works much like in vanilla Minecraft.  Notes:
+Farming with [Villagers](./Player-Goals:-Villagers) works much like in vanilla Minecraft.  Notes:
 
 * Farmer's Delight crops can be farmed by villagers, except for rice.
 * Farmers do not fully understand pathfinding to crops on Farmer's Delight Rich Soil Farmland; place a few blocks of normal Farmland at the most remote points from the farmer's composter and the farmer will tend to the crops on rich farmland on their way.
