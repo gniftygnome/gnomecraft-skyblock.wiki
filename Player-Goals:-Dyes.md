@@ -1,6 +1,6 @@
 # Dyes
 
-The availability of some dyes is limited by nonexistent world generation; similarly, some dyes are available by new non-vanilla means.  Methods of acquiring the various dyes are listed below.  For more information on farming the flowers, see [Player Goals: Flowers](./Player-Goals:-Flowers).
+The availability of some dyes is limited by nonexistent world generation; similarly, a couple dyes are available by new non-vanilla means.  Methods of acquiring the various dyes are listed below.  For more information on farming the flowers, see [Player Goals: Flowers](./Player-Goals:-Flowers).
 
 * White - [Bone Meal](./Player-Goals:-Bone-Meal), lily of the valley
 * Light Gray - oxeye daisy, azure bluet, black dye and two white dye, gray dye and white dye
