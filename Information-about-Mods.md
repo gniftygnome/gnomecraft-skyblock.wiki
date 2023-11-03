@@ -18,6 +18,7 @@
 | [BetterF3](https://github.com/TreyRuffy/BetterF3)  | both  | optional alternative debug presentation  |
 | [bettersafebed](https://modrinth.com/mod/better-safe-bed)  | server  | gameplay improvement  |
 | [boneequipment](https://modrinth.com/mod/bone-equipment)  | both  | early game tools and armor; WARNING: NOT OPEN SOURCE  |
+| [caracal](https://github.com/Ivan-Khar/CaracalMob)  | both  | cannot have too many cats  |
 | [carrier](https://modrinth.com/mod/carrier)  | both  | gameplay improvement  |
 | [cat_jam](https://modrinth.com/mod/cat_jam)  | client  | as ordained by Sulpher  |
 | [charcoal-plus](https://modrinth.com/mod/charcoalplus)  | both  | furnace fuel efficiency  |
