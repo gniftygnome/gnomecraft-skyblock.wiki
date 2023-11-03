@@ -12,6 +12,7 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Fishing">Player Goals: Fishing</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Flight">Player Goals: Flight</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Flowstone">Player Goals: Flowstone</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Heads">Player Goals: Heads</a></li>
   </ul>
   &nbsp;&nbsp;<b>Things to Acquire</b>
   <ul>
