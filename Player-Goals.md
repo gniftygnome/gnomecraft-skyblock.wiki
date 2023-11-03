@@ -35,6 +35,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Canvas](./Player-Goals:-Canvas)
 * [Charcoal](./Player-Goals:-Charcoal)
 * [Charcoal Piece](./Player-Goals:-Charcoal-Piece)
+* [Clay Block](./Player-Goals:-Clay-Block)
 * [Coal](./Player-Goals:-Coal)
 * [Cobblestone](./Player-Goals:-Cobblestone)
 * [Cocoa Beans](./Player-Goals:-Cocoa-Beans)
