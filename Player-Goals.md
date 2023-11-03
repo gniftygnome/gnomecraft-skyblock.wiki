@@ -62,6 +62,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Lapis Lazuli](./Player-Goals:-Lapis)
 * [Lava Bucket](./Player-Goals:-Lava-Bucket)
 * [Leather](./Player-Goals:-Leather)
+* [Magma Block](./Player-Goals:-Magma-Block)
 * [Moss Block](./Player-Goals:-Moss-Block)
 * [Moss Carpet](./Player-Goals:-Moss-Carpet)
 * [Mushroom](./Player-Goals:-Mushroom)
