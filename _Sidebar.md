@@ -30,6 +30,7 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Canvas">Player Goals: Canvas</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Charcoal">Player Goals: Charcoal</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Charcoal-Piece">Player Goals: Charcoal Piece</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Clay-Block">Player Goals: Clay Block</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Coal">Player Goals: Coal</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Cobblestone">Player Goals: Cobblestone</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Cocoa-Beans">Player Goals: Cocoa Beans</a></li>
