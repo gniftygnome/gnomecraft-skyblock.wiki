@@ -49,6 +49,7 @@
 | [farmers-delight](https://github.com/newhoryzon/farmers-delight-fabric)  | both  | ropes, bark, more crops  |
 | [ferritecore](https://github.com/malte0811/FerriteCore)  | both  | reduced memory consumption  |
 | [flowstone](https://modrinth.com/mod/flowstone)  | both  | access to Overworld ores via stone generation  |
+| [geckolib](https://github.com/bernie-g/geckolib/wiki)  | both  | required library  |
 | [gottagofast](https://github.com/oskardotglobal/gottagofast-fabric)  | server  | improve flight performance  |
 | [grassseeds](https://modrinth.com/mod/grass-seeds)  | server  | one pathway to acquiring grass blocks  |
 | [grind-enchantments](https://modrinth.com/mod/grind-enchantments)  | both  | improve enchantment mechanics  |
