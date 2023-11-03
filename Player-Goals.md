@@ -66,6 +66,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Magma Block](./Player-Goals:-Magma-Block)
 * [Moss Block](./Player-Goals:-Moss-Block)
 * [Moss Carpet](./Player-Goals:-Moss-Carpet)
+* [Mud](./Player-Goals:-Mud)
 * [Mushroom](./Player-Goals:-Mushroom)
 * [Obsidian](./Player-Goals:-Obsidian)
 * [Obsidian Pile](./Player-Goals:-Obsidian-Pile)
