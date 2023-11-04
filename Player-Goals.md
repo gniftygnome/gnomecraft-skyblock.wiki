@@ -26,6 +26,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Bed](./Player-Goals:-Bed)
 * [Black Gravel](./Player-Goals:-Black-Gravel)
 * [Black Sand](./Player-Goals:-Black-Sand)
+* [Blaze Powder](./Player-Goals:-Blaze-Powder)
 * [Bone](./Player-Goals:-Bone)
 * [Bone Meal](./Player-Goals:-Bone-Meal)
 * [Book](./Player-Goals:-Book)
