@@ -26,7 +26,7 @@ The basic requirements to begin keeping animals in Gnomecraft Skyblock games are
 | Frog  | froglights  | In swamp biomes  |
 | Glow Squid  | glow ink sac  | In water, at light level 0, in the Overworld (except Deep Dark biome), below layer 30  |
 | Horse  | leather  | In plains and savannas, on grass blocks  |
-| Brown Mooshroom  | milk, mushroom stew, suspicious stew (see note below), brown mushroom, raw beef, leather  | Reversibly, when a red mooshroom is struck by lightning  |
+| Brown Mooshroom  | milk, mushroom stew, suspicious stew (see [note](./Player-Goals:-Husbandry#suspicious-stew-from-brown-mooshrooms) below), brown mushroom, raw beef, leather  | Reversibly, when a red mooshroom is struck by lightning  |
 | Red Mooshroom  | milk, mushroom stew, red mushroom, raw beef, leather  | In mushroom fields biomes, at a light level of 9 or higher, on [Mycelium](./Player-Goals:-Mycelium)  |
 | Mule  | leather  | Cross-breed a horse and donkey  |
 | Ocelot  | none  | In Jungle biomes, on grass blocks, above sea level, subject to **hostile** mob cap  |
