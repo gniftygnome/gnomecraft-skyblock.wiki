@@ -4,7 +4,7 @@ As usual, access to the Nether is via a Nether Portal.  Thus, the gating factors
 
 ## Construct the Frame
 
-(If the player has at least ten Obsidian, this step can be replaced with merely constructing the portal frame...)
+(If the player has at least ten Obsidian, this step can be replaced with merely constructing the portal frame with it...)
 
 The player must create a space to construct the portal where the floor is fireproof.  After that, a curtain of falling water should be created behind or in front of the desired portal frame (run solid blocks above the level of the top of the frame to-be and dump buckets of water on them).  Next, the player works their way around the frame, placing lava in the open spaces adjacent to the water where obsidian is desired.  The lava will immediately convert to obsidian.
 
