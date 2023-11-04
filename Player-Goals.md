@@ -5,6 +5,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 ## Gameplay Goals
 
 * [Axes](./Player-Goals:-Axes)
+* [Brewing](./Player-Goals:-Brewing)
 * [Dyes](./Player-Goals:-Dyes)
 * [Enchanting](./Player-Goals:-Enchanting)
 * [Farming](./Player-Goals:-Farming)
