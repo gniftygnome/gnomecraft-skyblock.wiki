@@ -15,6 +15,7 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Heads">Player Goals: Heads</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Husbandry">Player Goals: Husbandry</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Spatial-Harvesters">Player Goals: Spatial Harvesters</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-The-End">Player Goals: The End</a></li>
   </ul>
   &nbsp;&nbsp;<b>Things to Acquire</b>
   <ul>
