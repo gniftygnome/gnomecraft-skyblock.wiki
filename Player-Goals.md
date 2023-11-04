@@ -46,6 +46,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Emerald](./Player-Goals:-Emerald)
 * [Enchanting Table](./Player-Goals:-Enchanting-Table)
 * [Fishing Rod](./Player-Goals:-Fishing-Rod)
+* [Flint](./Player-Goals:-Flint)
 * [Flowers](./Player-Goals:-Flowers)
 * [Gold Ingot](./Player-Goals:-Gold-Ingot)
 * [Gold Nugget](./Player-Goals:-Gold-Nugget)
