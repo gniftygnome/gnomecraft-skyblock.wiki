@@ -1,6 +1,6 @@
 # The Nether
 
-As usual, access to the Nether is via a Nether Portal.  Thus, the gating factors are [Obsidian](./Player-Goals:-Obsidian) and an ignition source.  Or put a bit differently, [Water](./Player-Goals:-Water-Bucket), [Lava](./Player-Goals:-Lava-Bucket), and flammable blocks...  The process is likely familiar to anybody who speed-runs Minecraft, but less so to other players.
+As usual, access to the Nether is via a Nether Portal.  Thus, the gating factors are [Obsidian](./Player-Goals:-Obsidian) and an ignition source.  However, prior to visiting the Nether, the player will not have access to [Flint](./Player-Goals:-Flint) and may not have access to a [Diamond](./Player-Goals:-Diamond) pickaxe.  Working with what is available, the ingredients are instead: [Water](./Player-Goals:-Water-Bucket), [Lava](./Player-Goals:-Lava-Bucket), and flammable blocks...  The process is likely familiar to anybody who speed-runs Minecraft, but less so to other players.
 
 ## Construct the Frame
 
