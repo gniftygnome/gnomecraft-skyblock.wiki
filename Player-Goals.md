@@ -76,6 +76,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Mud](./Player-Goals:-Mud)
 * [Mushroom](./Player-Goals:-Mushroom)
 * [Mycelium](./Player-Goals:-Mycelium)
+* [Nether Star](./Player-Goals:-Nether-Star)
 * [Obsidian](./Player-Goals:-Obsidian)
 * [Obsidian Pile](./Player-Goals:-Obsidian-Pile)
 * [Obsidian Shard](./Player-Goals:-Obsidian-Shard)
@@ -103,4 +104,5 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Volcanic Rock](./Player-Goals:-Volcanic-Rock)
 * [Water Bucket](./Player-Goals:-Water-Bucket)
 * [Wind Chime](./Player-Goals:-Wind-Chime)
+* [Wither Skeleton Skull](./Player-Goals:-Wither-Skeleton-Skull)
 * [Wool](./Player-Goals:-Wool)
