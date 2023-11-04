@@ -6,6 +6,7 @@
   &nbsp;&nbsp;<b>Gameplay Goals</b>
   <ul>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Axes">Player Goals: Axes</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Brewing">Player Goals: Brewing</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Dyes">Player Goals: Dyes</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Enchanting">Player Goals: Enchanting</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Farming">Player Goals: Farming</a></li>
