@@ -18,6 +18,7 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Spatial-Harvesters">Player Goals: Spatial Harvesters</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-The-End">Player Goals: The End</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-The-Nether">Player Goals: The Nether</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Villagers">Player Goals: Villagers</a></li>
   </ul>
   &nbsp;&nbsp;<b>Things to Acquire</b>
   <ul>
