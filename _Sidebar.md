@@ -74,6 +74,7 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Mud">Player Goals: Mud</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Mushroom">Player Goals: Mushroom</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Mycelium">Player Goals: Mycelium</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Nether-Star">Player Goals: Nether Star</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Obsidian">Player Goals: Obsidian</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Obsidian-Pile">Player Goals: Obsidian Pile</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Obsidian-Shard">Player Goals: Obsidian Shard</a></li>
@@ -102,6 +103,7 @@
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Volcanic-Rock">Player Goals: Volcanic Rock</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Water-Bucket">Player Goals: Water Bucket</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Wind-Chime">Player Goals: Wind Chime</a></li>
+    <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Wither-Skeleton-Skull">Player Goals: Wither Skeleton Skull</a></li>
     <li><a href="https://github.com/gniftygnome/gnomecraft-skyblock/wiki/Player-Goals:-Wool">Player Goals: Wool</a></li>
   </ul>
 </li>
