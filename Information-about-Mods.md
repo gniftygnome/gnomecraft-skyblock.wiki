@@ -44,10 +44,12 @@
 | [elytraslot](https://github.com/illusivesoulworks/elytraslot)  | both  | armor simultaneously with elytra or wings  |
 | [entity_texture_features](https://github.com/Traben-0/Entity_Texture_Features)  | client  | optional enable custom entity textures  |
 | [fabric-api](https://fabricmc.net/wiki/start)  | both  | required library  |
+| [fabricautocrafter](https://github.com/Tater-Certified/FabricAutoCrafter/tree/1.20)  | both  | automatic crafting  |
 | [FabricProxy-Lite](https://github.com/OKTW-Network/FabricProxy-Lite)  | server  | optional for server admins  |
 | [fallingleaves](https://github.com/RandomMcSomethin/fallingleaves)  | client  | visual improvement  |
 | [farmers-delight](https://github.com/newhoryzon/farmers-delight-fabric)  | both  | ropes, bark, more crops  |
 | [ferritecore](https://github.com/malte0811/FerriteCore)  | both  | reduced memory consumption  |
+| [fix-keyboard-on-linux](https://modrinth.com/mod/fix-keyboard-on-linux)  | client  | optional, for Linux users  |
 | [flowstone](https://modrinth.com/mod/flowstone)  | both  | access to Overworld ores via stone generation  |
 | [geckolib](https://github.com/bernie-g/geckolib/wiki)  | both  | required library  |
 | [gottagofast](https://github.com/oskardotglobal/gottagofast-fabric)  | server  | improve flight performance  |
