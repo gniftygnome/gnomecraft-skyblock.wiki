@@ -91,7 +91,7 @@
 | [reacharound](https://github.com/spAnser/reacharound)  | client  | bedrock reach-around placement for java edition  |
 | [rocks](https://modrinth.com/mod/this-rocks)  | both  | provides stone fragments used extensively in early game  |
 | [servertick](https://github.com/sammko/servertick-fabric)  | both  | optional performance debugging  |
-| [shulkerboxtooltip](https://modrinth.com/mod/shulkerboxtooltip)  | both  | player convenience  |
+| [shulkerboxtooltip](https://modrinth.com/mod/shulkerboxtooltip)  | client  | player convenience  |
 | [simpletech](https://modrinth.com/mod/simpletech)  | both  | early game resource acquisition  |
 | [skylark](https://github.com/gniftygnome/skylark/wiki)  | both  | worldgen and player spawn  |
 | [skys-the-limit](https://github.com/gniftygnome/skys-the-limit)  | both  | skyblock glue mod  |
