@@ -109,6 +109,7 @@
 | [spatialharvesters](https://modrinth.com/mod/spatial-harvesters-fabric)  | both  | mid to late game resource acquisition  |
 | [starlight](https://github.com/PaperMC/Starlight)  | server  | light engine performance  |
 | [stendhal](https://modrinth.com/mod/stendhal)  | client  | optional books and text improvements; WARNING: NOT OPEN SOURCE  |
+| [stormfest](https://modrinth.com/mod/stormfest)  | both  | summon lightning storms  |
 | [syncmatica](https://github.com/End-Tech/syncmatica)  | both  | optional, enables sharing litematica schematics  |
 | [TaxFreeLevels](https://github.com/Fourmisain/TaxFreeLevels)  | both  | gameplay improvement  |
 | [terrestria](https://github.com/TerraformersMC/Terrestria)  | both  | add Overworld biomes and resources  |
