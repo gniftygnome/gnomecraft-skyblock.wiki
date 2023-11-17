@@ -18,6 +18,7 @@
 | [better_christmas_chests](https://github.com/MrMelon54/better-christmas-chests-fabric)  | client  | make annoying christmas egg configurable  |
 | [BetterF3](https://github.com/TreyRuffy/BetterF3)  | both  | optional alternative debug presentation  |
 | [bettersafebed](https://modrinth.com/mod/better-safe-bed)  | server  | gameplay improvement  |
+| [betterthanmending](https://github.com/legobmw99/BetterThanMending)  | server  | gameplay improvement  |
 | [boneequipment](https://modrinth.com/mod/bone-equipment)  | both  | early game tools and armor; WARNING: NOT OPEN SOURCE  |
 | [caracal](https://github.com/Ivan-Khar/CaracalMob)  | both  | cannot have too many cats  |
 | [carrier](https://modrinth.com/mod/carrier)  | both  | gameplay improvement  |
