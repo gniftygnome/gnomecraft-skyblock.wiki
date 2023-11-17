@@ -39,6 +39,7 @@
 | [cullleaves](https://modrinth.com/mod/cull-leaves)  | client  | optional graphics performance; recommend [Better Leaves](https://modrinth.com/resourcepack/better-leaves) resource pack  |
 | [custom-item-range-combination](https://modrinth.com/mod/custom-item-range-combination)  | server  | item entity performance improvement  |
 | [dark-loading-screen](https://github.com/A5b84/dark-loading-screen)  | client  | optional client configurability  |
+| [DeathKnell](https://github.com/Darkhax-Minecraft/Death-Knell)  | both  | spice up death messages  |
 | [DisableCustomWorldsAdvice](https://github.com/rdvdev2/DisableCustomWorldsAdvice)  | clent  | optional standard mod  |
 | [dispenser-cauldron](https://github.com/Frekvens1/Fabric-Dispenser-Cauldron)  | both  | automate lava generators  |
 | [DripSounds](https://modrinth.com/mod/dripsounds-fabric)  | client  | audible improvement  |
