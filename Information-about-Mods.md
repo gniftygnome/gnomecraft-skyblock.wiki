@@ -10,6 +10,7 @@
 | [armor-stand-editor](https://github.com/Patbox/ArmorStandEditor)  | server  | builder convenience  |
 | [atmosfera](https://github.com/Haven-King/Atmosfera)  | client  | audible improvement  |
 | [autofish](https://github.com/MrTroot/autofish)  | both  | automate fishing for early-game progression  |
+| [automated-crafting](https://modrinth.com/mod/automated-crafting/)  | both  | automate crafting for late-game progression  |
 | [AxesAreWeapons](https://modrinth.com/mod/axes-are-weapons)  | server  | because axes are weapons  |
 | [badpackets](https://github.com/badasintended/badpackets)  | both  | required library  |
 | [basalt-crusher](https://github.com/gniftygnome/basalt-crusher/wiki)  | both  | renewable stone generation to gravel and sand  |
@@ -44,7 +45,6 @@
 | [elytraslot](https://github.com/illusivesoulworks/elytraslot)  | both  | armor simultaneously with elytra or wings  |
 | [entity_texture_features](https://github.com/Traben-0/Entity_Texture_Features)  | client  | optional enable custom entity textures  |
 | [fabric-api](https://fabricmc.net/wiki/start)  | both  | required library  |
-| [fabricautocrafter](https://github.com/Tater-Certified/FabricAutoCrafter/tree/1.20)  | both  | automatic crafting  |
 | [FabricProxy-Lite](https://github.com/OKTW-Network/FabricProxy-Lite)  | server  | optional for server admins  |
 | [fallingleaves](https://github.com/RandomMcSomethin/fallingleaves)  | client  | visual improvement  |
 | [farmers-delight](https://github.com/newhoryzon/farmers-delight-fabric)  | both  | ropes, bark, more crops  |
