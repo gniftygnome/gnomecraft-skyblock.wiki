@@ -33,6 +33,7 @@
 | [compost](https://github.com/yurisuika/Compost/wiki)  | both  | composters provide both dirt and bone meal  |
 | [continuity](https://github.com/PepperCode1/Continuity)  | client  | connected textures  |
 | [cooldown-coordinator](https://github.com/gniftygnome/cooldown-coordinator/wiki)  | both  | required library  |
+| [Couplings](https://modrinth.com/mod/couplings)  | server  | gameplay improvement  |
 | [crops_love_rain](https://modrinth.com/mod/crops-love-rain)  | both  | speed up crop growth in early game  |
 | [crossstitch](https://github.com/VelocityPowered/CrossStitch)  | server  | optional for server admins  |
 | [cullleaves](https://modrinth.com/mod/cull-leaves)  | client  | optional graphics performance; recommend [Better Leaves](https://modrinth.com/resourcepack/better-leaves) resource pack  |
