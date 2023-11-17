@@ -87,6 +87,7 @@
 | [modmenu](https://modrinth.com/mod/modmenu)  | both  | because we have a lot of mods installed  |
 | [nocreeperholes](https://github.com/valoeghese/Nocreeperholes)  | server  | configurable suppression of mob griefing  |
 | [no-telemetry](https://github.com/kb-1000/no-telemetry)  | client  | do you like to be spied on  |
+| [npc-variety](https://modrinth.com/mod/npc-variety)  | both  | makes it easier to recognize individual villagers  |
 | [obtainable-end](https://github.com/gniftygnome/obtainable-end/wiki)  | both  | provides a pathway to The End  |
 | [Pick-Block-Pro](https://github.com/Sjouwer/pick-block-pro)  | client  | improvements to block picking  |
 | [Pl3xMap](https://github.com/granny/Pl3xMap/wiki)  | server  | optional web map server  |
