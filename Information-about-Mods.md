@@ -117,6 +117,7 @@
 | [windchimes](https://github.com/Hibiii/Windchimes)  | both  | adds wind chimes; a true audible improvement  |
 | [wmitaf](https://github.com/ShaksterNano/WMITAF)  | client  | better tooltips  |
 | [woodenhoppers](https://github.com/haykam821/Wooden-Hoppers)  | both  | early game item movement and automation  |
+| [working_graves](https://github.com/StoneLabs/working-graves)  | server  | mid-game death item protection  |
 | [wthit](https://github.com/badasintended/wthit)  | both  | better tooltips  |
 | [Xaeros_Minimap](https://modrinth.com/mod/xaeros-minimap)  | client  | add mini-map; WARNING: NOT OPEN SOURCE  |
 | [XaerosWorldMap](https://modrinth.com/mod/xaeros-world-map)  | both  | add in-game map; WARNING: NOT OPEN SOURCE  |
