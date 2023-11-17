@@ -102,6 +102,7 @@
 | [simpletech](https://modrinth.com/mod/simpletech)  | both  | early game resource acquisition  |
 | [skylark](https://github.com/gniftygnome/skylark/wiki)  | both  | worldgen and player spawn  |
 | [skys-the-limit](https://github.com/gniftygnome/skys-the-limit)  | both  | skyblock glue mod  |
+| [sneak_through_berries](https://modrinth.com/mod/sneak-through-berries)  | both  | easier berry harvesting  |
 | [sodium](https://modrinth.com/mod/sodium)  | client  | visual improvement  |
 | [soundphysics](https://github.com/henkelmax/sound-physics-remastered)  | client  | audible improvement  |
 | [spark](https://spark.lucko.me/docs)  | both  | optional performance debugging  |
