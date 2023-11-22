@@ -116,6 +116,7 @@
 | [tooltipfix](https://github.com/kyrptonaught/tooltipfix)  | client  | make tooltips wrap  |
 | [traverse](https://github.com/TerraformersMC/Traverse)  | both  | add Overworld biomes and resources  |
 | [trinkets](https://github.com/emilyploszaj/trinkets)  | both  | required library  |
+| [vanilla-hammers](https://github.com/Draylar/vanilla-hammers)  | both  | expedient stone breaking  |
 | [villager-hats](https://github.com/PinkGoosik/villager-hats)  | both  | acquire and wear villager hats  |
 | [windchimes](https://github.com/Hibiii/Windchimes)  | both  | adds wind chimes; a true audible improvement  |
 | [wmitaf](https://github.com/ShaksterNano/WMITAF)  | client  | better tooltips  |
