@@ -5,6 +5,7 @@
 | ---- | ---- | -------- |
 | [alternate-current](https://github.com/SpaceWalkerRS/alternate-current)  | server  | redstone performance  |
 | [AmbientEnvironment](https://github.com/jaredlll08/Ambient-Environment)  | client  | visual improvement  |
+| [animal_feeding_trough](https://github.com/Slexom/animal-feeding-trough)  | both  | automated farming  |
 | [architectury](https://github.com/architectury/architectury-api)  | both  | required library  |
 | [ArdaGrass](https://modrinth.com/mod/ardagrass)  | client  | visual improvement  |
 | [armor-stand-editor](https://github.com/Patbox/ArmorStandEditor)  | server  | builder convenience  |
