@@ -53,6 +53,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Ender Eye](./Player-Goals:-Ender-Eye)
 * [Ender Pearl](./Player-Goals:-Ender-Pearl)
 * [Enchanting Table](./Player-Goals:-Enchanting-Table)
+* [Feeding Trough](./Player-Goals:-Feeding-Trough)
 * [Fishing Rod](./Player-Goals:-Fishing-Rod)
 * [Flint](./Player-Goals:-Flint)
 * [Flowers](./Player-Goals:-Flowers)
