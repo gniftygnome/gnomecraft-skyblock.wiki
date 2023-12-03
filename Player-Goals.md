@@ -25,6 +25,7 @@ This is the primary player documentation for the Gnomecraft skyblock modpack.  Y
 * [Anvil](./Player-Goals:-Anvil)
 * [Bamboo](./Player-Goals:-Bamboo)
 * [Bed](./Player-Goals:-Bed)
+* [Bell](./Player-Goals:-Bell)
 * [Black Gravel](./Player-Goals:-Black-Gravel)
 * [Black Sand](./Player-Goals:-Black-Sand)
 * [Blaze Powder](./Player-Goals:-Blaze-Powder)
